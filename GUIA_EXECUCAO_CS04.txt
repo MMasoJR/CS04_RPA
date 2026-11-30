@@ -177,16 +177,3 @@ e gravado enquanto o banco nao responde. Causas, em ordem de probabilidade:
 
 Dica: "Modo: BATCH" no inicio do log significa que o .env nao tem
 PIPELINE_MODE=once (ele roda em loop; Ctrl+C para parar).
-
---------------------------------------------------------------------
-ORDEM RESUMIDA PARA A ENTREGA
---------------------------------------------------------------------
-    pip install -r requirements_cs04.txt -r requirements_cs03.txt
-    playwright install chromium
-    pytest tests/test_pipeline_local.py -v
-    python -m src.pipeline.orchestrator
-    python -m scripts.run_e2e_demo
-    streamlit run src/dashboard/app.py
-    git add . && git commit -m "CS04: pipeline integrado" && git push
-
-========================================================================
