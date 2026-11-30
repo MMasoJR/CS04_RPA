@@ -1,4 +1,4 @@
-# CS03_RPA — Digital Twin: Monitoramento Preditivo de Motores Elétricos
+# CS04_RPA — Digital Twin: Monitoramento Preditivo de Motores Elétricos
 
 > Challenge Sprints (FIAP — Programação e Ciência da Computação) · RPA
 > **CS02** coleta e registro · **CS03** web scraping + ML + eventos · **CS04** integração e suporte operacional
