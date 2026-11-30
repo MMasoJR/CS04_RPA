@@ -1,0 +1,192 @@
+========================================================================
+  CS04_RPA — GUIA DE EXECUCAO
+  Digital Twin — Monitoramento Preditivo de Motores Eletricos
+========================================================================
+
+--------------------------------------------------------------------
+1. PRE-REQUISITOS
+--------------------------------------------------------------------
+- Python 3.12 e ambiente virtual (venv) ativado
+- Projeto Postgres no Supabase (ou outro Postgres)
+- Arquivo .env na raiz do projeto (NUNCA sobe pro Git):
+
+    DB_HOST=db.<PROJECT_ID>.supabase.co
+    DB_PORT=5432
+    DB_USER=postgres
+    DB_PASSWORD=<sua senha>
+    DB_NAME=postgres
+
+    PIPELINE_MODE=once          # once | batch | streaming
+    BATCH_INTERVAL_SECONDS=30
+    NUM_MOTORS=15
+    LOG_LEVEL=INFO
+
+  Opcionais da CS04 (todos tem padrao, so ajuste se quiser):
+    INCIDENT_NORMAL_CYCLES_TO_RESOLVE=3     leituras normais p/ encerrar a ocorrencia
+    INCIDENT_ESCALATE_AFTER_OCCURRENCES=3   reincidencias p/ encaminhar a manutencao
+    CONTEXT_MAX_AGE_HOURS=24                idade maxima do contexto do scraper
+    RAG_EXPORT_DIR=data/rag
+    RETRAIN_EVERY_CYCLES=20                 0 = nao retreinar automaticamente
+    DB_CONNECT_RETRIES=3
+
+--------------------------------------------------------------------
+2. INSTALACAO
+--------------------------------------------------------------------
+    pip install -r requirements_cs04.txt -r requirements_cs03.txt
+    playwright install chromium
+
+--------------------------------------------------------------------
+3. CONFERIR A CONEXAO COM O BANCO
+--------------------------------------------------------------------
+    python -c "from config.settings import settings; print(settings.database_url)"
+
+O host deve ser o do Supabase, NUNCA "localhost". Se aparecer localhost:
+- confira se o arquivo se chama exatamente ".env";
+- no PowerShell, veja se ha variaveis de ambiente DB_* "presas" na
+  sessao:  Get-ChildItem Env:DB_*   (remova com Remove-Item Env:DB_HOST etc.)
+
+As tabelas novas da CS04 (incidents e incident_history) sao criadas
+AUTOMATICAMENTE na primeira execucao — nao precisa rodar nenhum SQL.
+
+--------------------------------------------------------------------
+4. RODAR O PIPELINE INTEGRADO (todos os estagios)
+--------------------------------------------------------------------
+    python -m src.pipeline.orchestrator
+
+Estagios: coleta -> carga bruta -> transformacao -> validacao -> carga
+processada -> deteccao de anomalia -> regras -> ocorrencias (com
+recomendacao tecnica) -> snapshot + dados para RAG.
+
+- No primeiro ciclo, se nao existir o contexto tecnico (scraper), o
+  pipeline roda o scraper sozinho (pode levar alguns segundos). Depois
+  ele so atualiza quando o arquivo passa de CONTEXT_MAX_AGE_HOURS.
+- Se o banco estiver fora do ar, o ciclo e pulado e registrado em log;
+  o proximo ciclo se recupera sozinho.
+- PIPELINE_MODE=batch deixa rodando em loop (Ctrl+C para parar).
+
+--------------------------------------------------------------------
+5. GERAR A EVIDENCIA DE EXECUCAO PONTA A PONTA (entregavel da CS04)
+--------------------------------------------------------------------
+    python -m scripts.run_e2e_demo
+
+Roda 3 cenarios controlados pelo fluxo real e comprova a cadeia:
+alerta detectado -> status atualizado -> recomendacao tecnica registrada
+-> ocorrencia encaminhada/encerrada (com historico).
+
+  A) temperatura critica  -> encaminhada -> normaliza -> encerrada sozinha
+  B) temperatura em alerta -> aberta (preventiva) -> normaliza -> encerrada
+  C) vibracao critica -> encaminhada -> resolucao registrada pela manutencao
+
+Gera na pasta evidencias/ (COMMITE essa pasta no Git):
+    evidencia_e2e.md                 relatorio legivel
+    evidencia_e2e.json               dados completos + logs por estagio
+    rag_operational_documents.jsonl  copia dos dados entregues ao assistente
+
+No terminal aparece OK/FALHA para cada uma das 9 checagens.
+ATENCAO: o script grava dados de teste no banco configurado no .env.
+
+--------------------------------------------------------------------
+6. (OPCIONAL) SIMULAR HISTORICO COM ANOMALIAS
+--------------------------------------------------------------------
+    python -m scripts.seed_65_readings
+
+65 leituras simuladas (~23% com anomalia) passando pelo fluxo completo.
+Ao final imprime o resumo: anomalias, alertas, ocorrencias abertas,
+encaminhadas e encerradas, documentos exportados para o RAG.
+
+--------------------------------------------------------------------
+7. MODELO DE ML
+--------------------------------------------------------------------
+O Isolation Forest e retreinado sozinho a cada RETRAIN_EVERY_CYCLES
+ciclos, a partir da tabela processed_readings (precisa de >= 30
+leituras). Para forcar manualmente:
+
+    python -m scripts.retrain_anomaly_model
+
+Enquanto nao ha historico suficiente, vale o fallback por limiares fisicos.
+
+--------------------------------------------------------------------
+8. DASHBOARD
+--------------------------------------------------------------------
+Rode a partir da RAIZ do projeto:
+
+    streamlit run src/dashboard/app.py
+
+Mostra: status de cada motor, ocorrencias abertas com a recomendacao
+tecnica e o historico (rastreabilidade), botao para registrar a
+resolucao, graficos, snapshot e log de alertas. Na barra lateral ha a
+opcao "Atualizar automaticamente (30s)" e a situacao dos dados do RAG.
+Requer data/cadastro_ativos.csv (gerado por src/automations/rpa_cadastro.py).
+
+--------------------------------------------------------------------
+9. TESTES (65)
+--------------------------------------------------------------------
+    pytest tests/test_pipeline_local.py -v
+
+Usam SQLite em memoria: NAO dependem do Supabase.
+
+--------------------------------------------------------------------
+10. DADOS PARA O ASSISTENTE / RAG
+--------------------------------------------------------------------
+A cada ciclo o pipeline atualiza:
+    data/rag/operational_documents.jsonl   (1 documento por linha)
+    data/rag/manifest.json                 (data/hora e contagens)
+
+Consulta direta, sem passar pelo arquivo (em Python):
+    from src.automations.rag_exporter import RagExporter
+    RagExporter(session).get_operational_context("MTR-001")
+
+--------------------------------------------------------------------
+11. DADOS ANTIGOS NO SUPABASE (so se voce ja rodou o seed da CS03)
+--------------------------------------------------------------------
+Antes da CS04, leituras normais eram gravadas com event_type =
+'STATUS_CHANGE'. O dashboard e o RAG ja ignoram isso, mas se quiser
+limpar, rode no SQL Editor do Supabase:
+
+    UPDATE asset_events
+       SET event_type = 'NORMAL_READING'
+     WHERE event_type = 'STATUS_CHANGE' AND metric IS NOT NULL;
+
+--------------------------------------------------------------------
+11B. ERRO "could not translate host name ... Name or service not known"
+--------------------------------------------------------------------
+O pipeline NAO quebra (pula o ciclo e tenta de novo no proximo), mas nada
+e gravado enquanto o banco nao responde. Causas, em ordem de probabilidade:
+
+1) PROJETO PAUSADO no Supabase (projetos gratuitos pausam apos ~7 dias sem
+   uso). Abra o painel do Supabase > seu projeto: se aparecer "Paused",
+   clique em "Restore project" e espere alguns minutos. Obs.: depois de ~90
+   dias pausado o Supabase nao restaura mais; nesse caso crie um projeto
+   novo, troque DB_HOST no .env (db.<NOVO_ID>.supabase.co) e a senha — as
+   tabelas sao criadas sozinhas na primeira execucao.
+
+2) REDE SEM IPv6. O host "db.<id>.supabase.co" (conexao direta) so tem
+   endereco IPv6; redes so com IPv4 nao resolvem. Teste no PowerShell:
+       nslookup db.<PROJECT_ID>.supabase.co
+   - "Non-existent domain"      -> projeto pausado/removido (causa 1)
+   - so endereco IPv6 (2600:..) -> use o "Session pooler" (IPv4):
+     Supabase > botao "Connect" > "Session pooler", e no .env:
+         DB_HOST=aws-0-<regiao>.pooler.supabase.com   (como aparece la)
+         DB_PORT=5432
+         DB_USER=postgres.<PROJECT_ID>
+         DB_PASSWORD=<mesma senha>
+         DB_NAME=postgres
+
+3) .env errado: confira com
+       python -c "from config.settings import settings; print(settings.database_url)"
+
+Dica: "Modo: BATCH" no inicio do log significa que o .env nao tem
+PIPELINE_MODE=once (ele roda em loop; Ctrl+C para parar).
+
+--------------------------------------------------------------------
+ORDEM RESUMIDA PARA A ENTREGA
+--------------------------------------------------------------------
+    pip install -r requirements_cs04.txt -r requirements_cs03.txt
+    playwright install chromium
+    pytest tests/test_pipeline_local.py -v
+    python -m src.pipeline.orchestrator
+    python -m scripts.run_e2e_demo
+    streamlit run src/dashboard/app.py
+    git add . && git commit -m "CS04: pipeline integrado" && git push
+
+========================================================================

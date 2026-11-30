@@ -1,0 +1,43 @@
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# Variáveis de ambiente / segredos — NUNCA commitar
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Dados gerados pelo pipeline (não são código-fonte, são artefatos de execução)
+# CSVs GERADOS pelo pipeline (ignorados). Os CSVs de ENTRADA — legacy_export.csv,
+# novos_ativos.csv e cadastro_ativos.csv — ficam versionados de propósito.
+data/raw_readings.csv
+data/processed_readings.csv
+data/snapshots.csv
+data/pipeline_logs.csv
+data/models/
+data/rag/
+data/*.db
+*.db
+data/weg_w22_technical_context.json
+data/weg_w22_technical_context.csv
+
+# Logs
+logs/
+*.log
+
+# Playwright
+node_modules/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Evidências de execução (evidencias/) são versionadas de propósito — NÃO ignorar

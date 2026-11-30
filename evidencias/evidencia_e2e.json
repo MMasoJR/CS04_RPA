@@ -1,0 +1,1375 @@
+{
+  "gerado_em": "2026-11-30T14:43:41.698792",
+  "run_id": "5f457446-7641-4f9f-9a1f-407e5e1a5a62",
+  "passos": [
+    {
+      "cenario": "A",
+      "descricao": "Leitura normal (baseline)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 7,
+        "status": "RESOLVED",
+        "severidade": "ALERTA",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Leitura normal (baseline)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 7,
+        "status": "RESOLVED",
+        "severidade": "ALERTA",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Temperatura crítica (118 °C)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 118.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 60.0
+      },
+      "anomalia_detectada": true,
+      "evento": {
+        "severidade": "CRITICO",
+        "metrica": "temperature",
+        "valor": 118.0,
+        "limiar": 105.0,
+        "acao_sugerida": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)"
+      },
+      "status_ativo": "CRITICAL",
+      "mudancas_de_status": [
+        {
+          "asset_tag": "MTR-001",
+          "from": "OPERATIONAL",
+          "to": "CRITICAL"
+        }
+      ],
+      "ocorrencia": {
+        "id": 9,
+        "status": "ESCALATED",
+        "severidade": "CRITICO",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Temperatura crítica persiste (119 °C)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 119.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 60.0
+      },
+      "anomalia_detectada": true,
+      "evento": {
+        "severidade": "CRITICO",
+        "metrica": "temperature",
+        "valor": 119.0,
+        "limiar": 105.0,
+        "acao_sugerida": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)"
+      },
+      "status_ativo": "CRITICAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 9,
+        "status": "ESCALATED",
+        "severidade": "CRITICO",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Motor normalizado (1/3)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "CRITICAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 9,
+        "status": "ESCALATED",
+        "severidade": "CRITICO",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Motor normalizado (2/3)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "CRITICAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 9,
+        "status": "ESCALATED",
+        "severidade": "CRITICO",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "A",
+      "descricao": "Motor normalizado (3/3)",
+      "asset_tag": "MTR-001",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [
+        {
+          "asset_tag": "MTR-001",
+          "from": "CRITICAL",
+          "to": "OPERATIONAL"
+        }
+      ],
+      "ocorrencia": {
+        "id": 9,
+        "status": "RESOLVED",
+        "severidade": "CRITICO",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Leitura normal (baseline)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 1,
+        "status": "RESOLVED",
+        "severidade": "ALERTA",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Temperatura em alerta (95 °C)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 95.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 70.0
+      },
+      "anomalia_detectada": true,
+      "evento": {
+        "severidade": "ALERTA",
+        "metrica": "temperature",
+        "valor": 95.0,
+        "limiar": 90.0,
+        "acao_sugerida": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)"
+      },
+      "status_ativo": "WARNING",
+      "mudancas_de_status": [
+        {
+          "asset_tag": "MTR-002",
+          "from": "OPERATIONAL",
+          "to": "WARNING"
+        }
+      ],
+      "ocorrencia": {
+        "id": 10,
+        "status": "OPEN",
+        "severidade": "ALERTA",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Temperatura em alerta persiste (96 °C)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 96.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 67.0
+      },
+      "anomalia_detectada": true,
+      "evento": {
+        "severidade": "ALERTA",
+        "metrica": "temperature",
+        "valor": 96.0,
+        "limiar": 90.0,
+        "acao_sugerida": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)"
+      },
+      "status_ativo": "WARNING",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 10,
+        "status": "OPEN",
+        "severidade": "ALERTA",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Motor normalizado (1/3)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "WARNING",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 10,
+        "status": "OPEN",
+        "severidade": "ALERTA",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Motor normalizado (2/3)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "WARNING",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 10,
+        "status": "OPEN",
+        "severidade": "ALERTA",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "B",
+      "descricao": "Motor normalizado (3/3)",
+      "asset_tag": "MTR-002",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [
+        {
+          "asset_tag": "MTR-002",
+          "from": "WARNING",
+          "to": "OPERATIONAL"
+        }
+      ],
+      "ocorrencia": {
+        "id": 10,
+        "status": "RESOLVED",
+        "severidade": "ALERTA",
+        "ocorrencias": 2
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "C",
+      "descricao": "Leitura normal (baseline)",
+      "asset_tag": "MTR-003",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 2.0,
+        "carga_corrente_pct": 80.0,
+        "health_score": 100.0
+      },
+      "anomalia_detectada": false,
+      "evento": {
+        "severidade": "INFO",
+        "metrica": "temperature",
+        "valor": 62.0,
+        "limiar": null,
+        "acao_sugerida": null
+      },
+      "status_ativo": "OPERATIONAL",
+      "mudancas_de_status": [],
+      "ocorrencia": {
+        "id": 6,
+        "status": "RESOLVED",
+        "severidade": "ALERTA",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "C",
+      "descricao": "Vibração crítica (9,5 mm/s)",
+      "asset_tag": "MTR-003",
+      "leitura": {
+        "temperatura_c": 62.0,
+        "vibracao_mm_s": 9.5,
+        "carga_corrente_pct": 80.0,
+        "health_score": 88.0
+      },
+      "anomalia_detectada": true,
+      "evento": {
+        "severidade": "CRITICO",
+        "metrica": "vibration",
+        "valor": 9.5,
+        "limiar": 7.1,
+        "acao_sugerida": "Inspecionar acoplamento e base (causa provavel: Desalinhamento/desbalanceamento)"
+      },
+      "status_ativo": "CRITICAL",
+      "mudancas_de_status": [
+        {
+          "asset_tag": "MTR-003",
+          "from": "OPERATIONAL",
+          "to": "CRITICAL"
+        }
+      ],
+      "ocorrencia": {
+        "id": 11,
+        "status": "ESCALATED",
+        "severidade": "CRITICO",
+        "ocorrencias": 1
+      },
+      "falhas": []
+    },
+    {
+      "cenario": "C",
+      "descricao": "Equipe de manutenção registra a resolução",
+      "asset_tag": "MTR-003",
+      "resolucao_manual_registrada": true,
+      "status_ativo": "OPERATIONAL"
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": 1,
+      "asset_tag": "MTR-002",
+      "metrica": "power_factor",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:18",
+      "encerrada_em": "2026-11-30 14:24:39",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Engenharia Elétrica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Engenharia Elétrica.\nCausa provável: Motor operando abaixo da carga nominal.\nPassos:\n1. Avaliar o dimensionamento do motor frente à carga real\n2. Verificar o banco de capacitores e a correção do fator de potência\n3. Acompanhar a tendência do fator de potência nos próximos ciclos\nReferência técnica (referência normativa IEC 60034-1 + base interna): Avaliar dimensionamento e banco de capacitores (causa provável: Motor operando abaixo da carga nominal)",
+      "tipo_resolucao": "AUTO_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:19",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em power_factor (valor=0.785). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:24:39",
+          "acao": "RESOLVED",
+          "de": "OPEN",
+          "para": "RESOLVED",
+          "detalhes": "[AUTO_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "asset_tag": "MTR-003",
+      "metrica": "vibration",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:20",
+      "encerrada_em": "2026-11-30 14:30:02",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Programar análise de vibração (espectro) no ponto de medição do mancal\n2. Verificar aperto da base e dos parafusos de fixação\n3. Conferir alinhamento do acoplamento e lubrificação dos rolamentos\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:21",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em vibration (valor=5.03). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:25:00",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Reincidência: 3 leituras anômalas sem normalização — encaminhada à equipe Manutenção Mecânica."
+        },
+        {
+          "em": "2026-11-30 14:30:02",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "asset_tag": "MTR-005",
+      "metrica": "vibration",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:23",
+      "encerrada_em": "2026-11-30 14:24:56",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Programar análise de vibração (espectro) no ponto de medição do mancal\n2. Verificar aperto da base e dos parafusos de fixação\n3. Conferir alinhamento do acoplamento e lubrificação dos rolamentos\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:23",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em vibration (valor=5.4). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:24:37",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Reincidência: 3 leituras anômalas sem normalização — encaminhada à equipe Manutenção Mecânica."
+        },
+        {
+          "em": "2026-11-30 14:24:56",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "asset_tag": "MTR-001",
+      "metrica": "vibration",
+      "severidade": "CRITICO",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:24",
+      "encerrada_em": "2026-11-30 14:24:51",
+      "tipo_procedimento": "CORRETIVO",
+      "prioridade": "P1",
+      "sla_horas": 4,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento CORRETIVO — prioridade P1, SLA 4h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Reduzir a carga e avaliar parada controlada do motor\n2. Inspecionar acoplamento, alinhamento e balanceamento do conjunto\n3. Verificar folga e estado dos rolamentos; substituir se houver desgaste\n4. Registrar a leitura de vibração pós-correção para comprovar a normalização\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:25",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em vibration (valor=6.83). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:24:31",
+          "acao": "SEVERITY_UPGRADED",
+          "de": "OPEN",
+          "para": "OPEN",
+          "detalhes": "Severidade ALERTA -> CRITICO; recomendação atualizada (CORRETIVO, P1)."
+        },
+        {
+          "em": "2026-11-30 14:24:31",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Severidade crítica: encaminhada à manutenção."
+        },
+        {
+          "em": "2026-11-30 14:24:51",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "asset_tag": "MTR-004",
+      "metrica": "vibration",
+      "severidade": "CRITICO",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:28",
+      "encerrada_em": "2026-11-30 14:25:01",
+      "tipo_procedimento": "CORRETIVO",
+      "prioridade": "P1",
+      "sla_horas": 4,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento CORRETIVO — prioridade P1, SLA 4h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Reduzir a carga e avaliar parada controlada do motor\n2. Inspecionar acoplamento, alinhamento e balanceamento do conjunto\n3. Verificar folga e estado dos rolamentos; substituir se houver desgaste\n4. Registrar a leitura de vibração pós-correção para comprovar a normalização\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:29",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em vibration (valor=6.19). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:24:42",
+          "acao": "SEVERITY_UPGRADED",
+          "de": "OPEN",
+          "para": "OPEN",
+          "detalhes": "Severidade ALERTA -> CRITICO; recomendação atualizada (CORRETIVO, P1)."
+        },
+        {
+          "em": "2026-11-30 14:24:42",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Severidade crítica: encaminhada à manutenção."
+        },
+        {
+          "em": "2026-11-30 14:25:01",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "asset_tag": "MTR-003",
+      "metrica": "power_factor",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:34",
+      "encerrada_em": "2026-11-30 14:30:02",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Engenharia Elétrica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Engenharia Elétrica.\nCausa provável: Motor operando abaixo da carga nominal.\nPassos:\n1. Avaliar o dimensionamento do motor frente à carga real\n2. Verificar o banco de capacitores e a correção do fator de potência\n3. Acompanhar a tendência do fator de potência nos próximos ciclos\nReferência técnica (referência normativa IEC 60034-1 + base interna): Avaliar dimensionamento e banco de capacitores (causa provável: Motor operando abaixo da carga nominal)",
+      "tipo_resolucao": "AUTO_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:34",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em power_factor (valor=0.788). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:30:02",
+          "acao": "RESOLVED",
+          "de": "OPEN",
+          "para": "RESOLVED",
+          "detalhes": "[AUTO_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "asset_tag": "MTR-001",
+      "metrica": "vibration",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:24:57",
+      "encerrada_em": "2026-11-30 14:27:01",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Programar análise de vibração (espectro) no ponto de medição do mancal\n2. Verificar aperto da base e dos parafusos de fixação\n3. Conferir alinhamento do acoplamento e lubrificação dos rolamentos\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "AUTO_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:24:57",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em vibration (valor=6.54). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:27:01",
+          "acao": "RESOLVED",
+          "de": "OPEN",
+          "para": "RESOLVED",
+          "detalhes": "[AUTO_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "asset_tag": "MTR-004",
+      "metrica": "vibration",
+      "severidade": "CRITICO",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:25:07",
+      "encerrada_em": "2026-11-30 14:30:04",
+      "tipo_procedimento": "CORRETIVO",
+      "prioridade": "P1",
+      "sla_horas": 4,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento CORRETIVO — prioridade P1, SLA 4h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Reduzir a carga e avaliar parada controlada do motor\n2. Inspecionar acoplamento, alinhamento e balanceamento do conjunto\n3. Verificar folga e estado dos rolamentos; substituir se houver desgaste\n4. Registrar a leitura de vibração pós-correção para comprovar a normalização\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:25:08",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta CRITICO em vibration (valor=7.82). Recomendação CORRETIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:25:08",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Severidade crítica: encaminhada à equipe Manutenção Mecânica (prioridade P1, SLA 4h)."
+        },
+        {
+          "em": "2026-11-30 14:30:04",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "asset_tag": "MTR-001",
+      "metrica": "temperature",
+      "severidade": "CRITICO",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:40:51",
+      "encerrada_em": "2026-11-30 14:41:38",
+      "tipo_procedimento": "CORRETIVO",
+      "prioridade": "P1",
+      "sla_horas": 4,
+      "equipe": "Manutenção Elétrica",
+      "recomendacao": "Procedimento CORRETIVO — prioridade P1, SLA 4h, equipe: Manutenção Elétrica.\nCausa provável: Sobrecarga ou ventilacao obstruida.\nPassos:\n1. Reduzir a carga ou parar o motor seguindo o procedimento de bloqueio e etiquetagem (LOTO)\n2. Inspecionar o sistema de ventilação e a temperatura ambiente do local\n3. Medir a resistência de isolamento do enrolamento antes de religar\n4. Abrir análise de causa raiz e registrar a ocorrência no histórico do ativo\nReferência técnica (referência normativa IEC 60034-1 + base interna): Reduzir carga e verificar ventilacao (causa provável: Sobrecarga ou ventilacao obstruida); limites da classe de isolamento F: alerta 90.0°C, crítico 105.0°C",
+      "tipo_resolucao": "ESCALATED_THEN_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:40:51",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta CRITICO em temperature (valor=118.0). Recomendação CORRETIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:40:51",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Severidade crítica: encaminhada à equipe Manutenção Elétrica (prioridade P1, SLA 4h)."
+        },
+        {
+          "em": "2026-11-30 14:41:38",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[ESCALATED_THEN_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão. Ocorrência havia sido encaminhada à manutenção — recomenda-se confirmar a causa raiz."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "asset_tag": "MTR-002",
+      "metrica": "temperature",
+      "severidade": "ALERTA",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:42:01",
+      "encerrada_em": "2026-11-30 14:42:48",
+      "tipo_procedimento": "PREVENTIVO",
+      "prioridade": "P2",
+      "sla_horas": 48,
+      "equipe": "Manutenção Elétrica",
+      "recomendacao": "Procedimento PREVENTIVO — prioridade P2, SLA 48h, equipe: Manutenção Elétrica.\nCausa provável: Sobrecarga ou ventilacao obstruida.\nPassos:\n1. Verificar obstrução das aletas e do ventilador de refrigeração\n2. Conferir se a carga acoplada está dentro do nominal\n3. Programar inspeção termográfica do motor e do painel de acionamento\nReferência técnica (referência normativa IEC 60034-1 + base interna): Reduzir carga e verificar ventilacao (causa provável: Sobrecarga ou ventilacao obstruida); limites da classe de isolamento F: alerta 90.0°C, crítico 105.0°C",
+      "tipo_resolucao": "AUTO_NORMALIZED",
+      "notas_resolucao": "Encerrada automaticamente: 3 leituras consecutivas dentro do padrão.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:42:01",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta ALERTA em temperature (valor=95.0). Recomendação PREVENTIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:42:48",
+          "acao": "RESOLVED",
+          "de": "OPEN",
+          "para": "RESOLVED",
+          "detalhes": "[AUTO_NORMALIZED] Encerrada automaticamente: 3 leituras consecutivas dentro do padrão."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "asset_tag": "MTR-003",
+      "metrica": "vibration",
+      "severidade": "CRITICO",
+      "status": "RESOLVED",
+      "aberta_em": "2026-11-30 14:43:11",
+      "encerrada_em": "2026-11-30 14:43:17",
+      "tipo_procedimento": "CORRETIVO",
+      "prioridade": "P1",
+      "sla_horas": 4,
+      "equipe": "Manutenção Mecânica",
+      "recomendacao": "Procedimento CORRETIVO — prioridade P1, SLA 4h, equipe: Manutenção Mecânica.\nCausa provável: Desalinhamento/desbalanceamento.\nPassos:\n1. Reduzir a carga e avaliar parada controlada do motor\n2. Inspecionar acoplamento, alinhamento e balanceamento do conjunto\n3. Verificar folga e estado dos rolamentos; substituir se houver desgaste\n4. Registrar a leitura de vibração pós-correção para comprovar a normalização\nReferência técnica (referência normativa IEC 60034-1 + base interna): Inspecionar acoplamento e base (causa provável: Desalinhamento/desbalanceamento)",
+      "tipo_resolucao": "MANUAL",
+      "notas_resolucao": "Resolução registrada por Manutenção Mecânica. Rolamento do lado acoplado substituído e alinhamento refeito; vibração normalizada.",
+      "historico": [
+        {
+          "em": "2026-11-30 14:43:11",
+          "acao": "OPENED",
+          "de": null,
+          "para": "OPEN",
+          "detalhes": "Alerta CRITICO em vibration (valor=9.5). Recomendação CORRETIVO registrada."
+        },
+        {
+          "em": "2026-11-30 14:43:11",
+          "acao": "ESCALATED",
+          "de": "OPEN",
+          "para": "ESCALATED",
+          "detalhes": "Severidade crítica: encaminhada à equipe Manutenção Mecânica (prioridade P1, SLA 4h)."
+        },
+        {
+          "em": "2026-11-30 14:43:17",
+          "acao": "RESOLVED",
+          "de": "ESCALATED",
+          "para": "RESOLVED",
+          "detalhes": "[MANUAL] Resolução registrada por Manutenção Mecânica. Rolamento do lado acoplado substituído e alinhamento refeito; vibração normalizada."
+        }
+      ]
+    }
+  ],
+  "pipeline_logs": [
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 2,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    },
+    {
+      "estagio": "anomaly_detection",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "rules_engine",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 1,
+      "falhas": 0
+    },
+    {
+      "estagio": "incident_lifecycle",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 2,
+      "falhas": 0
+    },
+    {
+      "estagio": "snapshot_rag",
+      "status": "SUCCESS",
+      "entrada": 1,
+      "saida": 0,
+      "falhas": 0
+    }
+  ],
+  "rag": {
+    "generated_at": "2026-11-30T14:43:36.630549",
+    "documents": 77,
+    "by_type": {
+      "asset_status": 15,
+      "incident": 11,
+      "event": 34,
+      "knowledge_base": 17
+    },
+    "file": "data\\rag\\operational_documents.jsonl"
+  },
+  "contexto_para_assistente": {
+    "asset_tag": "MTR-001",
+    "found": true,
+    "status": "OPERATIONAL",
+    "last_reading": {
+      "temperature_c": 62.0,
+      "vibration_mm_s": 2.0,
+      "current_load_pct": 80.0,
+      "power_factor": 0.9,
+      "health_score": 100.0
+    },
+    "open_incidents": [],
+    "recent_alerts": [
+      {
+        "severity": "CRITICO",
+        "metric": "temperature",
+        "value": 119.0,
+        "suggested_action": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)",
+        "at": "2026-11-30 14:41:00"
+      },
+      {
+        "severity": "CRITICO",
+        "metric": null,
+        "value": null,
+        "suggested_action": "Status alterado de OPERATIONAL para CRITICAL",
+        "at": "2026-11-30 14:40:53"
+      },
+      {
+        "severity": "CRITICO",
+        "metric": "temperature",
+        "value": 118.0,
+        "suggested_action": "Reduzir carga e verificar ventilacao (causa provavel: Sobrecarga ou ventilacao obstruida)",
+        "at": "2026-11-30 14:40:48"
+      },
+      {
+        "severity": "ALERTA",
+        "metric": null,
+        "value": null,
+        "suggested_action": "Status alterado de OPERATIONAL para WARNING",
+        "at": "2026-11-30 14:25:15"
+      },
+      {
+        "severity": "ALERTA",
+        "metric": "vibration",
+        "value": 6.54,
+        "suggested_action": "Inspecionar acoplamento e base (causa provavel: Desalinhamento/desbalanceamento)",
+        "at": "2026-11-30 14:23:33"
+      }
+    ]
+  },
+  "checagens": {
+    "A: alerta CRITICO detectado": true,
+    "A: status do ativo foi para CRITICAL e voltou a OPERATIONAL": true,
+    "A: recomendação CORRETIVA (P1) registrada na ocorrência": true,
+    "A: ocorrência encaminhada e depois encerrada (rastreável)": true,
+    "B: alerta preventivo (P2) abriu ocorrência OPEN e encerrou sozinha": true,
+    "C: vibração crítica encaminhada e resolução manual registrada": true,
+    "Todos os ativos terminaram OPERATIONAL": true,
+    "Dados para RAG exportados (inclui as ocorrências)": true,
+    "Nenhuma falha de estágio durante a execução": true
+  },
+  "todas_aprovadas": true
+}
